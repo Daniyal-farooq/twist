@@ -57,7 +57,7 @@ export function Navigation() {
 
           {/* WhatsApp Button (Desktop) */}
           <a
-            href="https://wa.me/923001234567?text=Hi,%20I%20would%20like%20to%20place%20an%20order"
+            href="https://wa.me/923274170000?text=Hi,%20I%20would%20like%20to%20place%20an%20order"
             target="_blank"
             rel="noopener noreferrer"
             className="hidden lg:flex items-center gap-2 bg-primary text-primary-foreground px-5 py-2.5 rounded-full text-sm font-medium hover:bg-primary/90 transition-colors"
@@ -102,7 +102,7 @@ export function Navigation() {
               </Link>
             ))}
             <a
-              href="https://wa.me/923001234567?text=Hi,%20I%20would%20like%20to%20place%20an%20order"
+              href="https://wa.me/923274170000?text=Hi,%20I%20would%20like%20to%20place%20an%20order"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 bg-primary text-primary-foreground px-5 py-3 rounded-full text-sm font-medium hover:bg-primary/90 transition-colors mt-2"

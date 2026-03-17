@@ -18,7 +18,7 @@ const contactInfo = [
   {
     icon: Phone,
     title: "Call Us",
-    details: ["+92 300 1234567", "+92 41 1234567"],
+    details: ["+92 327 4170000",],
   },
   {
     icon: Mail,
@@ -61,7 +61,7 @@ export default function ContactPage() {
     setFormData(prev => ({ ...prev, [e.target.name]: e.target.value }))
   }
 
-  const whatsappNumber = "923001234567"
+  const whatsappNumber = "923274170000"
   const whatsappMessage = encodeURIComponent("Hello! I would like to place an order from Twist - The Dessert Shop.")
 
   return (
@@ -189,7 +189,7 @@ export default function ContactPage() {
                           type="tel"
                           value={formData.phone}
                           onChange={handleChange}
-                          placeholder="+92 300 1234567"
+                          placeholder="+92 327 4170000"
                           className="bg-background"
                         />
                       </Field>

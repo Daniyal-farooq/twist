@@ -270,7 +270,7 @@ export default function MenuPage() {
             Order your favorite desserts via WhatsApp for dine-in, takeaway, or delivery. We deliver across Faisalabad!
           </p>
           <a
-            href="https://wa.me/923001234567?text=Hi,%20I%20would%20like%20to%20place%20an%20order%20from%20your%20menu"
+            href="https://wa.me/923274170000?text=Hi,%20I%20would%20like%20to%20place%20an%20order%20from%20your%20menu"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-8 py-4 rounded-full text-base font-medium hover:bg-primary/90 transition-all hover:scale-105"
